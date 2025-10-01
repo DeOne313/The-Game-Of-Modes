@@ -1,12 +1,72 @@
 <!DOCTYPE html>
-<html lang="no">
-<head>
+<html lang="en">
+    <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Game Of Modes</title>
-</head>
-<body>
-    <h1>The game of Modes</h1>
-    
-</body>
+    <title>The Game of Modes</title>
+    <link rel="stylesheet" href="./Styles/style.css">
+    </head>
+        <body>
+
+            <h1>The Game of Modes</h1>
+
+            <h2>Text</h2>
+            <p>This is a simple text paragraph included directly in HTML. Text can be styled with HTML tags or dynamically generated using JavaScript.</p>
+            <p><strong>Alternative:</strong> Text can also be loaded from external files and displayed dynamically.</p>
+
+            <h2>Photo</h2>
+            <img src="./Images//photo.webp" alt="Example photo">
+            <p>This photo is included using the <code>&lt;img&gt;</code> tag in HTML.</p>
+            <p><strong>Alternative:</strong> Photos can also be added as CSS background images or loaded dynamically with JavaScript.</p>
+
+            <h2>Audio</h2>
+            <audio controls>
+            <source src="./Audio/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+            </audio>
+            <p>This audio clip is embedded using the <code>&lt;audio&gt;</code> tag with a sample MP3 file.</p>
+            <p><strong>Alternative:</strong> Audio can also be embedded from SoundCloud using their embed code.</p>
+
+            <h2>Video</h2>
+            <video controls width="500">
+            <source src="./Video/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            </video>
+            <p>This video is embedded using the <code>&lt;video&gt;</code> tag with an MP4 source file.</p>
+            <p><strong>Alternative:</strong> Videos can also be embedded from YouTube or Vimeo using <code>&lt;iframe&gt;</code> embed codes.</p>
+
+            <h2>Map</h2>
+            <iframe width="600" height="400" src="https://www.openstreetmap.org/export/embed.html?bbox=11.54%2C48.14%2C11.543%2C48.145&layer=mapnik"></iframe>
+            <p>This map is embedded from OpenStreetMap using an <code>&lt;iframe&gt;</code>.</p>
+            <p><strong>Alternative:</strong> A static map image can also be inserted as a photo, or interactive maps can be created using Leaflet.js or Google Maps API.</p>
+
+            <h2>Timeline</h2>
+            <ul>
+            <li><strong>2000:</strong> Example Event 1</li>
+            <li><strong>2010:</strong> Example Event 2</li>
+            <li><strong>2020:</strong> Example Event 3</li>
+            </ul>
+            <p>This is a simple HTML timeline made with an unordered list.</p>
+            <p><strong>Alternative:</strong> Interactive timelines can be built using TimelineJS or with custom JavaScript/CSS layouts.</p>
+
+            <h2>Chart</h2>
+            <img src="https://quickchart.io/chart?c={type:'bar',data:{labels:['A','B','C'],datasets:[{label:'Example',data:[5,10,7]}]}}" alt="Chart Example">
+            <p>This chart is generated using QuickChart and embedded as an image.</p>
+            <p><strong>Alternative:</strong> Charts can also be created with JavaScript libraries like Chart.js, D3.js, or Google Charts.</p>
+
+            <h2>Infoviz (Data Visualization)</h2>
+            <img src="./Images/infoviz.png" alt="Example photo of Infoviz">
+            <p>This is an example of Infoviz, its an image but it visualizes what Infoviz is.</p>
+            <p><strong>Alternative:</strong> Infoviz can be created manually with D3.js, Plotly, or Tableau embeds.</p>
+
+            <h2>Data</h2>
+            <pre>
+            Name, Age, Score
+            Alice, 24, 85
+            Bob, 30, 92
+            Charlie, 27, 78
+            </pre>
+            <p>This is a simple dataset displayed as preformatted text in HTML.</p>
+            <p><strong>Alternative:</strong> Data can also be displayed in a table or visualized with charts/graphs for better understanding.</p>
+
+        </body>
 </html>
